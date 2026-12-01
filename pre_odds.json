@@ -1,173 +1,175 @@
 {
- "updated_pt": "2026-11-28 18:17",
- "lines_updated_pt": "2026-11-28 18:14:39 PST",
+ "updated_pt": "2026-12-01 07:57",
+ "lines_updated_pt": "2026-11-30 14:07:31 PST",
  "source": "同事监控 monitor/lines.json（ESPN 记分板/核心接口的 DraftKings、Pinnacle 公开盘）；皇冠来自 monitor/crown.json",
  "games": {
-  "401910054": {
-   "away": "MIA",
-   "home": "CLE",
-   "books": [
-    {
-     "book": "DraftKings",
-     "line_home": 1.5,
-     "line_total": 238.5
-    },
-    {
-     "book": "Pinnacle",
-     "line_home": 1.5,
-     "line_total": 238.5
-    }
-   ],
-   "med_line_home": 1.5,
-   "med_total": 238.5,
-   "n": 2
-  },
-  "401910051": {
-   "away": "LAL",
-   "home": "MEM",
-   "books": [
-    {
-     "book": "DraftKings",
-     "line_home": -3.5,
-     "line_total": 229.5
-    },
-    {
-     "book": "Pinnacle",
-     "line_home": -4.0,
-     "line_total": 229.0
-    }
-   ],
-   "med_line_home": -3.75,
-   "med_total": 229.25,
-   "n": 2
-  },
-  "401910052": {
-   "away": "BOS",
-   "home": "SAS",
-   "books": [
-    {
-     "book": "DraftKings",
-     "line_home": 4.5,
-     "line_total": 213.5
-    },
-    {
-     "book": "Pinnacle",
-     "line_home": 5.0,
-     "line_total": 214.0
-    }
-   ],
-   "med_line_home": 4.75,
-   "med_total": 213.75,
-   "n": 2
-  },
-  "401910053": {
-   "away": "PHX",
-   "home": "UTA",
-   "books": [
-    {
-     "book": "DraftKings",
-     "line_home": -4.5,
-     "line_total": 223.5
-    },
-    {
-     "book": "Pinnacle",
-     "line_home": -5.0,
-     "line_total": 223.5
-    }
-   ],
-   "med_line_home": -4.75,
-   "med_total": 223.5,
-   "n": 2
-  },
-  "401910055": {
-   "away": "ORL",
-   "home": "DET",
-   "books": [
-    {
-     "book": "DraftKings",
-     "line_home": 5.5,
-     "line_total": 208.5
-    }
-   ],
-   "med_line_home": 5.5,
-   "med_total": 208.5,
-   "n": 1
-  },
-  "401910056": {
-   "away": "ATL",
-   "home": "NYK",
-   "books": [
-    {
-     "book": "DraftKings",
-     "line_home": 7.5,
-     "line_total": 218.5
-    },
-    {
-     "book": "Pinnacle",
-     "line_home": 6.5,
-     "line_total": 217.0
-    }
-   ],
-   "med_line_home": 7.0,
-   "med_total": 217.75,
-   "n": 2
-  },
-  "401910057": {
-   "away": "DEN",
-   "home": "TOR",
-   "books": [
-    {
-     "book": "DraftKings",
-     "line_home": -3.5,
-     "line_total": 223.5
-    },
-    {
-     "book": "Pinnacle",
-     "line_home": -3.5,
-     "line_total": 224.0
-    }
-   ],
-   "med_line_home": -3.5,
-   "med_total": 223.75,
-   "n": 2
-  },
-  "401910058": {
-   "away": "NOP",
-   "home": "POR",
-   "books": [
-    {
-     "book": "DraftKings",
-     "line_home": 9.5,
-     "line_total": 230.5
-    },
-    {
-     "book": "Pinnacle",
-     "line_home": 9.5,
-     "line_total": 228.5
-    }
-   ],
-   "med_line_home": 9.5,
-   "med_total": 229.5,
-   "n": 2
-  },
-  "401910059": {
-   "away": "LAC",
-   "home": "GSW",
+  "401910061": {
+   "away": "WAS",
+   "home": "CHA",
    "books": [
     {
      "book": "DraftKings",
      "line_home": 3.5,
-     "line_total": 215.5
+     "line_total": 213.5
     },
     {
      "book": "Pinnacle",
-     "line_home": 3.0,
-     "line_total": 216.0
+     "line_home": 3.5,
+     "line_total": 214.0
+    },
+    {
+     "book": "tpt",
+     "line_home": 3.5,
+     "line_total": "缺"
     }
    ],
-   "med_line_home": 3.25,
-   "med_total": 215.75,
-   "n": 2
+   "med_line_home": 3.5,
+   "med_total": 213.75,
+   "n": 3
+  },
+  "401910062": {
+   "away": "DEN",
+   "home": "DET",
+   "books": [
+    {
+     "book": "DraftKings",
+     "line_home": 2.5,
+     "line_total": 219.5
+    },
+    {
+     "book": "Pinnacle",
+     "line_home": 2.0,
+     "line_total": 218.5
+    },
+    {
+     "book": "tpt",
+     "line_home": 2.5,
+     "line_total": "缺"
+    }
+   ],
+   "med_line_home": 2.5,
+   "med_total": 219.0,
+   "n": 3
+  },
+  "401910063": {
+   "away": "OKC",
+   "home": "BKN",
+   "books": [
+    {
+     "book": "DraftKings",
+     "line_home": -9.5,
+     "line_total": 225.5
+    },
+    {
+     "book": "Pinnacle",
+     "line_home": -9.0,
+     "line_total": 225.5
+    },
+    {
+     "book": "tpt",
+     "line_home": -9.0,
+     "line_total": "缺"
+    }
+   ],
+   "med_line_home": -9.0,
+   "med_total": 225.5,
+   "n": 3
+  },
+  "401910064": {
+   "away": "LAL",
+   "home": "HOU",
+   "books": [
+    {
+     "book": "DraftKings",
+     "line_home": 6.5,
+     "line_total": 221.5
+    },
+    {
+     "book": "Pinnacle",
+     "line_home": 6.0,
+     "line_total": 221.0
+    },
+    {
+     "book": "tpt",
+     "line_home": 6.5,
+     "line_total": "缺"
+    }
+   ],
+   "med_line_home": 6.5,
+   "med_total": 221.25,
+   "n": 3
+  },
+  "401910065": {
+   "away": "BOS",
+   "home": "DAL",
+   "books": [
+    {
+     "book": "DraftKings",
+     "line_home": -1.5,
+     "line_total": 218.5
+    },
+    {
+     "book": "Pinnacle",
+     "line_home": -2.0,
+     "line_total": 218.5
+    },
+    {
+     "book": "tpt",
+     "line_home": -2.5,
+     "line_total": "缺"
+    }
+   ],
+   "med_line_home": -2.0,
+   "med_total": 218.5,
+   "n": 3
+  },
+  "401910066": {
+   "away": "SAS",
+   "home": "MIL",
+   "books": [
+    {
+     "book": "DraftKings",
+     "line_home": -8.5,
+     "line_total": 227.5
+    },
+    {
+     "book": "Pinnacle",
+     "line_home": -8.5,
+     "line_total": 227.0
+    },
+    {
+     "book": "tpt",
+     "line_home": -8.5,
+     "line_total": "缺"
+    }
+   ],
+   "med_line_home": -8.5,
+   "med_total": 227.25,
+   "n": 3
+  },
+  "401910067": {
+   "away": "NOP",
+   "home": "SAC",
+   "books": [
+    {
+     "book": "DraftKings",
+     "line_home": -1.5,
+     "line_total": 229.5
+    },
+    {
+     "book": "Pinnacle",
+     "line_home": -2.0,
+     "line_total": 230.5
+    },
+    {
+     "book": "tpt",
+     "line_home": -1.5,
+     "line_total": "缺"
+    }
+   ],
+   "med_line_home": -1.5,
+   "med_total": 230.0,
+   "n": 3
   }
  },
  "crown": [
