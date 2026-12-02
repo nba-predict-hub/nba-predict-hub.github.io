@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-01 17:14:29 PT",
+ "generated_at": "2026-12-01 19:09:51 PT",
  "exists": true,
  "locked": 6,
- "skipped": 53,
+ "skipped": 56,
  "rows": [
+  {
+   "game_date": "2026-12-02",
+   "game": "篮网 @ 雷霆",
+   "status": "SKIPPED",
+   "reason": "记录器中断过，首次看到的盘口不是真正开盘价",
+   "tier": "",
+   "pick": "",
+   "line": "",
+   "lock_time": "2026-12-01 19:09:19 PT",
+   "guard_info": false,
+   "flags": ""
+  },
+  {
+   "game_date": "2026-12-02",
+   "game": "魔术 @ 独行侠",
+   "status": "SKIPPED",
+   "reason": "记录器中断过，首次看到的盘口不是真正开盘价",
+   "tier": "",
+   "pick": "",
+   "line": "",
+   "lock_time": "2026-12-01 19:09:19 PT",
+   "guard_info": false,
+   "flags": ""
+  },
+  {
+   "game_date": "2026-12-02",
+   "game": "黄蜂 @ 凯尔特人",
+   "status": "SKIPPED",
+   "reason": "记录器中断过，首次看到的盘口不是真正开盘价",
+   "tier": "",
+   "pick": "",
+   "line": "",
+   "lock_time": "2026-12-01 19:09:19 PT",
+   "guard_info": false,
+   "flags": ""
+  },
   {
    "game_date": "2026-12-01",
    "game": "森林狼 @ 开拓者",
@@ -325,42 +361,6 @@
    "pick": "",
    "line": "",
    "lock_time": "2026-11-28 10:00:00 PT",
-   "guard_info": false,
-   "flags": ""
-  },
-  {
-   "game_date": "2026-11-28",
-   "game": "步行者 @ 公牛",
-   "status": "SKIPPED",
-   "reason": "记录器中断过，首次看到的盘口不是真正开盘价",
-   "tier": "",
-   "pick": "",
-   "line": "",
-   "lock_time": "2026-11-28 10:00:00 PT",
-   "guard_info": false,
-   "flags": ""
-  },
-  {
-   "game_date": "2026-11-28",
-   "game": "篮网 @ 黄蜂",
-   "status": "SKIPPED",
-   "reason": "记录器中断过，首次看到的盘口不是真正开盘价",
-   "tier": "",
-   "pick": "",
-   "line": "",
-   "lock_time": "2026-11-27 17:24:24 PT",
-   "guard_info": false,
-   "flags": ""
-  },
-  {
-   "game_date": "2026-11-28",
-   "game": "魔术 @ 奇才",
-   "status": "SKIPPED",
-   "reason": "记录器中断过，首次看到的盘口不是真正开盘价",
-   "tier": "",
-   "pick": "",
-   "line": "",
-   "lock_time": "2026-11-27 17:24:24 PT",
    "guard_info": false,
    "flags": ""
   }
