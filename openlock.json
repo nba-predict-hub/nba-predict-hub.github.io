@@ -1,9 +1,21 @@
 {
- "generated_at": "2026-12-02 16:34:55 PT",
+ "generated_at": "2026-12-02 19:22:52 PT",
  "exists": true,
  "locked": 6,
- "skipped": 64,
+ "skipped": 65,
  "rows": [
+  {
+   "game_date": "2026-12-03",
+   "game": "奇才 @ 热火",
+   "status": "SKIPPED",
+   "reason": "记录器中断过，首次看到的盘口不是真正开盘价",
+   "tier": "",
+   "pick": "",
+   "line": "",
+   "lock_time": "2026-12-02 19:22:35 PT",
+   "guard_info": false,
+   "flags": ""
+  },
   {
    "game_date": "2026-12-02",
    "game": "森林狼 @ 快船",
@@ -343,18 +355,6 @@
   {
    "game_date": "2026-11-29",
    "game": "鹈鹕 @ 开拓者",
-   "status": "SKIPPED",
-   "reason": "记录器中断过，首次看到的盘口不是真正开盘价",
-   "tier": "",
-   "pick": "",
-   "line": "",
-   "lock_time": "2026-11-28 17:59:05 PT",
-   "guard_info": false,
-   "flags": ""
-  },
-  {
-   "game_date": "2026-11-29",
-   "game": "掘金 @ 猛龙",
    "status": "SKIPPED",
    "reason": "记录器中断过，首次看到的盘口不是真正开盘价",
    "tier": "",
